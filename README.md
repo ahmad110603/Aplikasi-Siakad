@@ -66,3 +66,13 @@ cd C:\Users\User\.gemini\antigravity-ide\scratch\siakad-sma-rad
 node test_updated_attendance.js
 ```
 Hasil pengujian: **5/5 pengujian BERHASIL SEMPURNA (100% Pass)**.
+
+---
+
+## 📄 Dokumentasi Jurnal Ilmiah (`jurnal/`)
+
+Folder `jurnal/` berisi berkas naskah artikel ilmiah dan aset gambar yang menyertai sistem ini:
+- **`jurnal/Sistem informasi akademik RAD.docx`** — Naskah artikel ilmiah terbaru format Word (`.docx`) target SINTA 2 (studi kasus SMA Hidayatun Najah Samiran Proppo Pamekasan).
+- **`jurnal/Sistem informasi akademik RAD (preview).pdf`** — Pratinjau PDF (10 halaman) dari template artikel jurnal.
+- **`jurnal/jurnal_siakad_rad_sinta2.md`** — Draf naskah Markdown lengkap dengan diagram Mermaid, tabel evaluasi, dan 33 referensi terverifikasi (IEEE).
+- **`jurnal/figures/`** — Aset diagram jurnal (`fig1_rad_cycle.png`, `fig2_architecture.png`, `fig3_latency_chart.png`).
